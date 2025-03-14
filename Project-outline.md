@@ -81,7 +81,3 @@ Faction wars.
 1. Floor boss.
 2. Key.
 3. World quest.
-
-Hide Orbit
-Ask Orbit a question
-Summarize this page
